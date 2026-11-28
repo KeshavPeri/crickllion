@@ -8,9 +8,9 @@
   <meta name="description" content="Six cricket questions. One daily over. How deep is your ball knowledge?">
   <title>Crickllion | The daily cricket over</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=2">
   <script src="./theme.js"></script>
-  <script type="module" src="./app.js"></script>
+  <script type="module" src="./app.js?v=2"></script>
 </head>
 <body>
   <div class="shell">
@@ -79,6 +79,15 @@
   </template>
   <template id="between-template">
     <p class="eyebrow" data-ball-label></p>
+    <div class="shot" aria-hidden="true" hidden>
+      <strong class="shot-runs" data-runs-gained></strong>
+      <div class="shot-field">
+        <span class="shot-track"></span>
+        <span class="shot-trail"></span>
+        <span class="shot-ball"></span>
+        <span class="shot-burst"></span>
+      </div>
+    </div>
     <h1 class="between-title" data-call></h1>
     <p class="lede" data-outcome></p>
     <button type="button" class="button button-primary" data-action="next"><span data-next-label></span> <span aria-hidden="true">↗</span></button>

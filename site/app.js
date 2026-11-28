@@ -2,7 +2,7 @@ import { dailyForDate, matchAnswer, msUntilReset, shareText, todayUTC } from "./
 
 const ballSeconds = 25;
 const statePrefix = "crickllion.over.";
-const calls = { 0: "Dot ball.", 1: "A single.", 2: "Two runs.", 4: "To the boundary.", 6: "That’s a six." };
+const calls = { 0: "Dot ball.", 1: "A single.", 2: "Two runs.", 4: "Four to the rope!", 6: "That’s a six!" };
 const game = document.querySelector("#game");
 const balls = document.querySelector("#balls");
 const score = document.querySelector("#total-score");
@@ -58,7 +58,7 @@ function totalRuns() {
   return state.results.reduce((total, result) => total + result.runs, 0);
 }
 
-function refreshScoreboard() {
+function refreshScoreboard(celebrate = false) {
   score.textContent = totalRuns();
   balls.replaceChildren();
   daily.questions.forEach((question, index) => {
@@ -67,7 +67,10 @@ function refreshScoreboard() {
     ball.textContent = result ? result.runs : "–";
     ball.setAttribute("aria-label", `Ball ${index + 1}, ${result ? result.runs + " runs" : "unplayed"}`);
     if (result) ball.classList.add("scored");
-    if (result?.runs === 6) ball.classList.add("boundary-ball");
+    if (result?.runs >= 4) ball.dataset.boundary = result.runs;
+    if (celebrate && result?.runs && index === state.results.length - 1) {
+      ball.dataset.celebrate = result.runs;
+    }
     if (phase === "ball" && index === state.results.length) ball.setAttribute("aria-current", "step");
     balls.append(ball);
   });
@@ -146,16 +149,23 @@ function finishBall(answer) {
   renderBetween(true);
 }
 
-function renderBetween(focusNext = false) {
+function renderBetween(scoredNow = false) {
   phase = "between";
   const find = selectTemplate("between");
   const result = state.results.at(-1);
+  const shot = find(".shot");
+  if (shot && result.runs) {
+    shot.hidden = false;
+    shot.dataset.runs = result.runs;
+    shot.classList.toggle("shot-animate", scoredNow);
+    find("[data-runs-gained]").textContent = `+${result.runs}`;
+  }
   find("[data-ball-label]").textContent = `Ball ${state.results.length} of ${daily.questions.length}`;
   find("[data-call]").textContent = calls[result.runs];
   find("[data-outcome]").textContent = result.name || "You can review the answers at the end of the over.";
   find("[data-next-label]").textContent = state.results.length === daily.questions.length ? "See your scorecard" : "Next ball";
-  refreshScoreboard();
-  if (focusNext) find("[data-action=next]").focus({ preventScroll: true });
+  refreshScoreboard(scoredNow);
+  if (scoredNow) find("[data-action=next]").focus({ preventScroll: true });
 }
 
 function getStreak() {
