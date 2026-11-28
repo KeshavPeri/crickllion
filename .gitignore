@@ -1,0 +1,6 @@
+/site/puzzles.json
+/.venv/
+/data/
+/node_modules/
+__pycache__/
+.DS_Store

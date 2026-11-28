@@ -1,0 +1,11 @@
+{
+  "name": "crickllion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 scripts/build_schedule.py",
+    "test": "node --test",
+    "start": "python3 -m http.server 8000 --directory site"
+  }
+}
