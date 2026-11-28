@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_START = dt.date(2026, 11, 28)
 QUESTIONS_PER_DAY = 6
 STRICT_MINIMUM = 180
+WOMENS_CRICKET = re.compile(r"\b(?:women|womens|female|wpl)\b")
 
 
 def fail(message: str) -> None:
@@ -108,6 +109,11 @@ def family(row: dict[str, Any]) -> str:
     return row.get("family", row["category"]).casefold()
 
 
+def is_womens_cricket(row: dict[str, Any]) -> bool:
+    labels = (row.get("gender", ""), row["id"], row["category"], row["prompt"], row["source"]["label"])
+    return any(WOMENS_CRICKET.search(normalized(label)) for label in labels)
+
+
 def schedule(rows: list[dict[str, Any]], start: dt.date) -> dict[str, Any]:
     """Spread the scarcer kinds of questions across the whole calendar."""
     def stable_key(row: dict[str, Any]) -> str:
@@ -174,7 +180,7 @@ def main() -> int:
         for path in inputs:
             if path.exists():
                 rows.extend(load_bank(path))
-        rows = validate(rows)
+        rows = [row for row in validate(rows) if not is_womens_cricket(row)]
         if len(rows) < QUESTIONS_PER_DAY:
             if args.strict or rows:
                 fail(f"Need at least {QUESTIONS_PER_DAY} distinct validated questions; found {len(rows)}")
