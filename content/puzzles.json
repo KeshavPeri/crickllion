@@ -1,0 +1,463 @@
+[
+  {
+    "id": "mens-cwc-champions",
+    "category": "World Cups",
+    "prompt": "Name a men's Cricket World Cup champion (1975–2023).",
+    "answers": [
+      {
+        "name": "Australia",
+        "runs": 1,
+        "evidence": "Champions in 1987, 1999, 2003, 2007, 2015 and 2023.",
+        "aliases": [
+          "AUS",
+          "Aussies"
+        ]
+      },
+      {
+        "name": "India",
+        "runs": 1,
+        "evidence": "Champions in 1983 and 2011.",
+        "aliases": [
+          "IND"
+        ]
+      },
+      {
+        "name": "West Indies",
+        "runs": 4,
+        "evidence": "Champions in 1975 and 1979.",
+        "aliases": [
+          "WI",
+          "Windies"
+        ]
+      },
+      {
+        "name": "Pakistan",
+        "runs": 2,
+        "evidence": "Champions in 1992.",
+        "aliases": [
+          "PAK"
+        ]
+      },
+      {
+        "name": "Sri Lanka",
+        "runs": 6,
+        "evidence": "Champions in 1996.",
+        "aliases": [
+          "SL"
+        ]
+      },
+      {
+        "name": "England",
+        "runs": 2,
+        "evidence": "Champions in 2019.",
+        "aliases": [
+          "ENG"
+        ]
+      }
+    ],
+    "source": {
+      "label": "ICC: Men’s Cricket World Cup – the story so far",
+      "url": "https://www.icc-cricket.com/media-releases/icc-mens-cricket-world-cup-the-story-so-far"
+    },
+    "family": "Tournament history"
+  },
+  {
+    "id": "womens-cwc-champions",
+    "category": "Women’s cricket",
+    "prompt": "Name a Women’s Cricket World Cup champion (1973–2025).",
+    "answers": [
+      {
+        "name": "Australia",
+        "runs": 1,
+        "evidence": "Won seven editions through 2022, including 1978, 1982, 1988, 1997, 2005, 2013 and 2022.",
+        "aliases": [
+          "AUS",
+          "Aussies"
+        ]
+      },
+      {
+        "name": "England",
+        "runs": 2,
+        "evidence": "Champions in 1973, 1993 and 2009.",
+        "aliases": [
+          "ENG"
+        ]
+      },
+      {
+        "name": "New Zealand",
+        "runs": 6,
+        "evidence": "Champions in 2000.",
+        "aliases": [
+          "NZ"
+        ]
+      },
+      {
+        "name": "India",
+        "runs": 2,
+        "evidence": "First title in 2025.",
+        "aliases": [
+          "IND"
+        ]
+      }
+    ],
+    "source": {
+      "label": "ICC: Women’s World Cup history, 1973–2025",
+      "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/from-1973-2025-an-historic-look-at-the-women-s-world-cup"
+    },
+    "family": "Tournament history"
+  },
+  {
+    "id": "womens-cwc-career-runs",
+    "category": "Women’s cricket",
+    "prompt": "Name one of the five leading career run-scorers in Women’s Cricket World Cup history (ICC 2025 list).",
+    "answers": [
+      {
+        "name": "Debbie Hockley",
+        "runs": 4,
+        "evidence": "1,501 career runs."
+      },
+      {
+        "name": "Mithali Raj",
+        "runs": 1,
+        "evidence": "1,321 career runs."
+      },
+      {
+        "name": "Jan Brittin",
+        "runs": 6,
+        "evidence": "1,299 career runs."
+      },
+      {
+        "name": "Charlotte Edwards",
+        "runs": 2,
+        "evidence": "1,231 career runs."
+      },
+      {
+        "name": "Suzie Bates",
+        "runs": 2,
+        "evidence": "1,179 career runs."
+      }
+    ],
+    "source": {
+      "label": "ICC: Women’s World Cup records",
+      "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/five-records-that-may-be-broken-at-the-womens-world-cup"
+    },
+    "family": "Individual records"
+  },
+  {
+    "id": "womens-cwc-wickets",
+    "category": "Women’s cricket",
+    "prompt": "Name a player in the ICC’s 2025 list of leading Women’s Cricket World Cup wicket-takers.",
+    "answers": [
+      {
+        "name": "Jhulan Goswami",
+        "runs": 1,
+        "evidence": "43 career wickets."
+      },
+      {
+        "name": "Lynn Fullston",
+        "runs": 6,
+        "evidence": "39 career wickets."
+      },
+      {
+        "name": "Carole Hodges",
+        "runs": 4,
+        "evidence": "37 career wickets."
+      },
+      {
+        "name": "Clare Taylor",
+        "runs": 4,
+        "evidence": "36 career wickets."
+      },
+      {
+        "name": "Shabnim Ismail",
+        "runs": 2,
+        "evidence": "36 career wickets."
+      },
+      {
+        "name": "Megan Schutt",
+        "runs": 2,
+        "evidence": "34 career wickets."
+      },
+      {
+        "name": "Anya Shrubsole",
+        "runs": 2,
+        "evidence": "34 career wickets."
+      }
+    ],
+    "source": {
+      "label": "ICC: Women’s World Cup records",
+      "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/five-records-that-may-be-broken-at-the-womens-world-cup"
+    },
+    "family": "Individual records"
+  },
+  {
+    "id": "womens-cwc-high-scores",
+    "category": "Women’s cricket",
+    "prompt": "Name one of the five highest individual innings in Women’s Cricket World Cup history listed by ICC in 2025.",
+    "answers": [
+      {
+        "name": "Belinda Clark",
+        "runs": 2,
+        "evidence": "229 not out v Denmark, 1997."
+      },
+      {
+        "name": "Chamari Athapaththu",
+        "runs": 2,
+        "evidence": "178 not out v Australia, 2017."
+      },
+      {
+        "name": "Charlotte Edwards",
+        "runs": 4,
+        "evidence": "173 not out v Ireland, 1997."
+      },
+      {
+        "name": "Harmanpreet Kaur",
+        "runs": 1,
+        "evidence": "171 not out v Australia, 2017."
+      },
+      {
+        "name": "Stafanie Taylor",
+        "runs": 6,
+        "evidence": "171 v Sri Lanka, 2013."
+      }
+    ],
+    "source": {
+      "label": "ICC: Women’s World Cup records",
+      "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/five-records-that-may-be-broken-at-the-womens-world-cup"
+    },
+    "family": "Individual records"
+  },
+  {
+    "id": "womens-cwc-centuries",
+    "category": "Women’s cricket",
+    "prompt": "Name a batter tied on four centuries in Women’s Cricket World Cup history (ICC 2025 list).",
+    "answers": [
+      {
+        "name": "Nat Sciver-Brunt",
+        "runs": 2,
+        "evidence": "Four tournament centuries.",
+        "aliases": [
+          "Nat Sciver",
+          "Natalie Sciver-Brunt"
+        ]
+      },
+      {
+        "name": "Suzie Bates",
+        "runs": 2,
+        "evidence": "Four tournament centuries."
+      },
+      {
+        "name": "Charlotte Edwards",
+        "runs": 4,
+        "evidence": "Four tournament centuries."
+      },
+      {
+        "name": "Jan Brittin",
+        "runs": 6,
+        "evidence": "Four tournament centuries."
+      }
+    ],
+    "source": {
+      "label": "ICC: Women’s World Cup records",
+      "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/five-records-that-may-be-broken-at-the-womens-world-cup"
+    },
+    "family": "Individual records"
+  },
+  {
+    "id": "womens-cwc-best-bowling",
+    "category": "Women’s cricket",
+    "prompt": "Name a bowler with one of the four six-wicket hauls recorded in Women’s Cricket World Cup history (ICC 2025 list).",
+    "answers": [
+      {
+        "name": "Jackie Lord",
+        "runs": 4,
+        "evidence": "6/10 v India, Auckland, 1982; the record figures."
+      },
+      {
+        "name": "Glenys Page",
+        "runs": 6,
+        "evidence": "6/20."
+      },
+      {
+        "name": "Sophie Ecclestone",
+        "runs": 1,
+        "evidence": "6/36."
+      },
+      {
+        "name": "Anya Shrubsole",
+        "runs": 2,
+        "evidence": "6/46."
+      }
+    ],
+    "source": {
+      "label": "ICC: Women’s World Cup records",
+      "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/five-records-that-may-be-broken-at-the-womens-world-cup"
+    },
+    "family": "Individual records"
+  },
+  {
+    "id": "mens-cwc-high-innings",
+    "category": "World Cups",
+    "prompt": "Name one of the five highest individual innings in men’s Cricket World Cup history (ICC 2023 list).",
+    "answers": [
+      {
+        "name": "Martin Guptill",
+        "runs": 1,
+        "evidence": "237 not out v West Indies, 2015."
+      },
+      {
+        "name": "Chris Gayle",
+        "runs": 1,
+        "evidence": "215 v Zimbabwe, 2015."
+      },
+      {
+        "name": "Gary Kirsten",
+        "runs": 6,
+        "evidence": "188 not out v UAE, 1996."
+      },
+      {
+        "name": "Sourav Ganguly",
+        "runs": 2,
+        "evidence": "183 v Sri Lanka, 1999."
+      },
+      {
+        "name": "Viv Richards",
+        "runs": 4,
+        "evidence": "181 v Sri Lanka, 1987."
+      }
+    ],
+    "source": {
+      "label": "ICC: Men’s Cricket World Cup top fives",
+      "url": "https://www.icc-cricket.com/media-releases/icc-mens-cricket-world-cup-top-fives"
+    },
+    "family": "Individual records"
+  },
+  {
+    "id": "mens-cwc-best-bowling",
+    "category": "World Cups",
+    "prompt": "Name a bowler with one of the five best single-innings figures in men’s Cricket World Cup history (ICC 2023 list).",
+    "answers": [
+      {
+        "name": "Glenn McGrath",
+        "runs": 1,
+        "evidence": "7/15 v Namibia, 2003; best figures in the tournament."
+      },
+      {
+        "name": "Andy Bichel",
+        "runs": 4,
+        "evidence": "7/20 v England, 2003."
+      },
+      {
+        "name": "Tim Southee",
+        "runs": 2,
+        "evidence": "7/33 v England, 2015."
+      },
+      {
+        "name": "Winston Davis",
+        "runs": 6,
+        "evidence": "7/51 v Australia, 1983."
+      },
+      {
+        "name": "Graham Gilmour",
+        "runs": 4,
+        "evidence": "6/14 v England, 1975."
+      }
+    ],
+    "source": {
+      "label": "ICC: Men’s Cricket World Cup top fives",
+      "url": "https://www.icc-cricket.com/media-releases/icc-mens-cricket-world-cup-top-fives"
+    },
+    "family": "Individual records"
+  },
+  {
+    "id": "mens-cwc-wicket-takers",
+    "category": "World Cups",
+    "prompt": "Name one of the top 10 men’s World Cup wicket-takers through the 2007 tournament.",
+    "answers": [
+      {
+        "name": "Glenn McGrath",
+        "runs": 1,
+        "evidence": "71 wickets in 39 matches."
+      },
+      {
+        "name": "Wasim Akram",
+        "runs": 1,
+        "evidence": "55 wickets in 38 matches."
+      },
+      {
+        "name": "Muttiah Muralitharan",
+        "runs": 1,
+        "evidence": "53 wickets in 31 matches."
+      },
+      {
+        "name": "Chaminda Vaas",
+        "runs": 2,
+        "evidence": "49 wickets in 31 matches."
+      },
+      {
+        "name": "Javagal Srinath",
+        "runs": 2,
+        "evidence": "44 wickets in 34 matches."
+      },
+      {
+        "name": "Allan Donald",
+        "runs": 4,
+        "evidence": "38 wickets in 25 matches."
+      },
+      {
+        "name": "Imran Khan",
+        "runs": 2,
+        "evidence": "34 wickets in 28 matches."
+      },
+      {
+        "name": "Brad Hogg",
+        "runs": 4,
+        "evidence": "34 wickets in 21 matches."
+      },
+      {
+        "name": "Chris Harris",
+        "runs": 6,
+        "evidence": "32 wickets in 28 matches."
+      },
+      {
+        "name": "Shane Warne",
+        "runs": 1,
+        "evidence": "32 wickets in 17 matches."
+      }
+    ],
+    "source": {
+      "label": "ICC: Cricket World Cup leading wicket-takers",
+      "url": "https://www.icc-cricket.com/news/mcgrath-confirms-his-place-among-the-all-time-greats"
+    },
+    "family": "Individual records"
+  },
+  {
+    "id": "womens-cwc-finalists-2025",
+    "category": "Women’s cricket",
+    "prompt": "Name a finalist in the 2025 Women’s Cricket World Cup final.",
+    "answers": [
+      {
+        "name": "India",
+        "runs": 1,
+        "evidence": "Won the final and claimed their first title.",
+        "aliases": [
+          "IND"
+        ]
+      },
+      {
+        "name": "South Africa",
+        "runs": 6,
+        "evidence": "Runner-up in the 2025 final.",
+        "aliases": [
+          "RSA",
+          "SA"
+        ]
+      }
+    ],
+    "source": {
+      "label": "ICC: India clinch first Women’s Cricket World Cup title",
+      "url": "https://www.icc-cricket.com/news/india-clinch-historic-first-icc-women-s-cricket-world-cup-title"
+    },
+    "family": "Tournament history"
+  }
+]
